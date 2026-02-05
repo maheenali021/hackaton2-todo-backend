@@ -1,0 +1,27 @@
+[project]
+name = "todo-backend"
+version = "0.1.0"
+description = "Backend API for the Todo Web Application"
+authors = [{name = "Maheen Ali", email = "maheenalishah18@gmail.com"}]
+requires-python = ">=3.13"
+dependencies = [
+    "fastapi>=0.115.0",
+    "sqlmodel>=0.0.22",
+    "uvicorn>=0.32.0",
+    "pydantic>=2.10.1",
+    "python-jose[cryptography]>=3.3.0",
+    "passlib[bcrypt]>=1.7.4",
+    "python-multipart>=0.0.20",
+    "neon>=0.0.3",
+    "asyncpg>=0.30.0",
+    "alembic>=1.13.3",
+    "psycopg2-binary>=2.9.10",
+]
+
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools.packages.find]
+where = ["."]
+include = ["*"]

@@ -1,0 +1,19 @@
+runtime:
+  cpu: 2
+  memory: 8GiB
+  accelerator: null
+
+secrets:
+  - id: DATABASE_URL
+    description: Database connection string
+    required: false
+
+env:
+  - DATABASE_URL=sqlite:///./todo_app.db
+
+dependencies:
+  - pip install -r requirements.txt
+
+commands:
+  - python init_db.py
+  - python -m uvicorn app:app --host 0.0.0.0 --port $PORT
