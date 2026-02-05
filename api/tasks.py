@@ -2,10 +2,10 @@ from fastapi import APIRouter, Depends, HTTPException, status
 from sqlmodel import Session, select
 from typing import List
 from uuid import UUID
-from backend.database.session import get_session
-from backend.models.task import Task, TaskCreate, TaskUpdate
-from backend.schemas.task import TaskCreate as TaskCreateSchema, TaskUpdate as TaskUpdateSchema, TaskResponse
-from backend.utils.auth import verify_token
+from database.session import get_session
+from models.task import Task, TaskCreate, TaskUpdate
+from schemas.task import TaskCreate as TaskCreateSchema, TaskUpdate as TaskUpdateSchema, TaskResponse
+from utils.auth import verify_token
 from fastapi.security import HTTPBearer, HTTPAuthorizationCredentials
 from fastapi import Security
 

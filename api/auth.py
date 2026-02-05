@@ -2,10 +2,10 @@ from fastapi import APIRouter, Depends, HTTPException, status
 from sqlmodel import Session, select
 from datetime import timedelta
 from typing import Annotated
-from backend.database.session import get_session
-from backend.models.user import User, UserCreate
-from backend.schemas.user import UserCreate as UserCreateSchema, UserLogin, Token, UserResponse
-from backend.utils.auth import get_password_hash, verify_password, create_access_token, authenticate_user
+from database.session import get_session
+from models.user import User, UserCreate
+from schemas.user import UserCreate as UserCreateSchema, UserLogin, Token, UserResponse
+from utils.auth import get_password_hash, verify_password, create_access_token, authenticate_user
 from passlib.context import CryptContext
 
 router = APIRouter(prefix="/auth", tags=["auth"])

@@ -15,7 +15,7 @@ sys.path.append(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 from agents import Agent, Runner, function_tool
 from agents.models.openai_provider import OpenAIProvider
 from agents.items import ItemHelpers
-from backend.todo_mcp.todo_tools import add_task, list_tasks, complete_task, delete_task, update_task
+from todo_mcp.todo_tools import add_task, list_tasks, complete_task, delete_task, update_task
 
 # OpenRouter configuration
 OPENROUTER_API_KEY = os.getenv("OPENROUTER_API_KEY")

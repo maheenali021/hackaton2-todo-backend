@@ -3,8 +3,8 @@ from sqlmodel import Session, select
 from datetime import datetime
 import uuid
 
-from backend.database.session import engine
-from backend.models.task import Task
+from database.session import engine
+from models.task import Task
 
 def add_task(user_id: str, title: str, description: Optional[str] = None, due_date: Optional[datetime] = None) -> Task:
     """Add a new task to the user's list."""

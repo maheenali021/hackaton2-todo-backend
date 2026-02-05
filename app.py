@@ -9,7 +9,6 @@ from api.chat_endpoint import router as chat_router
 from init_db import create_db_and_tables
 from dotenv import load_dotenv
 import uvicorn
-from threading import Thread
 
 # Load environment variables
 load_dotenv()
@@ -51,8 +50,5 @@ def health_check():
     return {"status": "healthy"}
 
 # For Hugging Face Spaces compatibility
-def start_server():
-    uvicorn.run(app, host="0.0.0.0", port=int(os.environ.get("PORT", 7860)))
-
 if __name__ == "__main__":
-    start_server()
+    uvicorn.run(app, host="0.0.0.0", port=int(os.environ.get("PORT", 7860)))

@@ -1,9 +1,6 @@
 import sys
 import os
 
-# Add backend directory to path
-sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
-
 from sqlmodel import SQLModel
 from sqlalchemy import create_engine as sa_create_engine
 from dotenv import load_dotenv

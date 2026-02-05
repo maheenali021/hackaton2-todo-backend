@@ -5,7 +5,6 @@ pydantic==2.10.1
 python-jose[cryptography]==3.3.0
 passlib[bcrypt]==1.7.4
 python-multipart==0.0.20
-
 asyncpg==0.30.0
 alembic==1.13.3
 psycopg2-binary==2.9.10
@@ -13,3 +12,5 @@ better-exceptions==0.3.3
 openai
 mcp
 python-dotenv
+pydantic-settings
+typing-extensions

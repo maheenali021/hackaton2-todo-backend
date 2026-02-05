@@ -4,11 +4,11 @@ from typing import List, Optional
 import uuid
 from datetime import datetime
 
-from backend.database.session import engine
-from backend.models.conversation import Conversation, ConversationRead
-from backend.models.message import Message, MessageRead
-from backend.todo_agents.todo_agent import process_message
-from backend.api.tasks import get_current_user
+from database.session import engine
+from models.conversation import Conversation, ConversationRead
+from models.message import Message, MessageRead
+from todo_agents.todo_agent import process_message
+from api.tasks import get_current_user
 
 router = APIRouter(prefix="/chat", tags=["chat"])
 
