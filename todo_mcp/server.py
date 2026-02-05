@@ -7,7 +7,7 @@ from typing import Optional
 sys.path.append(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 
 from mcp.server.fastmcp import FastMCP
-from backend.todo_mcp.todo_tools import add_task, list_tasks, complete_task, delete_task, update_task
+from todo_mcp.todo_tools import add_task, list_tasks, complete_task, delete_task, update_task
 
 # Initialize FastMCP server
 mcp = FastMCP("Todo Task Manager")
