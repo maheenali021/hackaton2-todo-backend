@@ -16,3 +16,4 @@ fastmcp
 python-dotenv
 pydantic-settings
 typing-extensions
+openai-agents==0.0.17
