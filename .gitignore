@@ -1,0 +1,10 @@
+.env
+__pycache__/
+*.pyc
+.venv/
+env/
+todo_app.db
+.mypy_cache/
+.pytest_cache/
+.DS_Store
+find_agents.py
